@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#E23A8F"
+backgroundColor = "#1A1320"
+secondaryBackgroundColor = "#241B2C"
+textColor = "#F4EDE6"
+font = "sans serif"
+
+[server]
+enableCORS = true
+enableXsrfProtection = false
+# Serves frontend/static/ (bundled fonts) at /app/static/
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false

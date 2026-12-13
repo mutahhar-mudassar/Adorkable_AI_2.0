@@ -1,0 +1,7 @@
+# Extra libraries for training the EfficientNetB0 garment classifier
+# (python -m backend.ml.model_training ...). Not needed to run the app:
+# without a trained models/clothing_classifier/model.h5 the app uses its
+# built-in fallback classifier.
+-r requirements.txt
+tensorflow>=2.18.0
+keras>=3.6.0

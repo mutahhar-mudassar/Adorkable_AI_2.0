@@ -1,0 +1,16 @@
+venv/
+.venv/
+env/
+.git/
+__pycache__/
+*.pyc
+.env
+*.db
+uploads/
+models/
+test_images/
+docs/
+.pytest_cache/
+.sixth/
+default_garments/
+demo_accounts.json
